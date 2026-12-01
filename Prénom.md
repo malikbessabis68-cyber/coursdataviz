@@ -12,3 +12,6 @@ Cette première capture présente le tableau de bord interactif développé avec
 ![Description de l'image](graphiqueprénom.png)
 
 Ce graphique en barres horizontales présente les prénoms masculins les plus attribués pour une année donnée. Il permet de comparer facilement le nombre d'attributions de chaque prénom et d'identifier les plus populaires. Sur les données affichées, Gabriel arrive en première position avec 4 625 attributions, devant Noah avec 3 465 et Léo avec 3 420. Gabriel domine le classement en 2025, chez les prénoms Masculin. 
+
+### Consultation des données 
+![Description de l'image](.png)
