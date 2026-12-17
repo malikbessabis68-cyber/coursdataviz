@@ -1,6 +1,6 @@
 ## Analyse visuelle des émissions de CO2 par pays
 
-###Quels pays contribuent le plus aux émissions de CO₂, et comment notre interprétation change-t-elle selon les indicateurs et les représentations graphiques utilisés ?
+### Quels pays contribuent le plus aux émissions de CO₂, et comment notre interprétation change-t-elle selon les indicateurs et les représentations graphiques utilisés ?
 
 ## 1.Visualisation Réalisé.
 
