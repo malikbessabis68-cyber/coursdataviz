@@ -25,3 +25,11 @@ Les émissions totales mettent en avant les pays qui rejettent les plus grandes 
 Un pays peut donc être très bien classé en émissions totales sans l'être en émissions par habitant.
 
 Le classement peut également évoluer selon l'année sélectionnée.
+
+L'application permet de modifier l'échelle du graphique des émissions totales.
+
+Échelle linéaire : les différences entre les pays les plus émetteurs sont très visibles, mais les pays moins émetteurs peuvent être difficiles à comparer.
+
+Échelle logarithmique : les écarts sont visuellement réduits, ce qui permet de mieux observer les pays ayant des niveaux d'émissions plus faibles.
+
+Le choix de l'échelle influence donc la perception des différences entre les pays.
