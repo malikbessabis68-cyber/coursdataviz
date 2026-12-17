@@ -2,7 +2,7 @@
 
 ### Quels pays contribuent le plus aux émissions de CO₂, et comment notre interprétation change-t-elle selon les indicateurs et les représentations graphiques utilisés ?
 
-## 1.Visualisation Réalisé.
+## 1. Visualisation Réalisé.
 
 ![Graphique 1](CO2_1.png)
 
@@ -17,7 +17,7 @@ Cette deuxième visualisation présente les 10 pays ayant les émissions de CO�
 
 Contrairement au premier graphique, cet indicateur prend en compte la population de chaque pays.
 
-## 2.Interprétation des résultats
+## 2. Interprétation des résultats
 Les deux graphiques montrent que le choix de l'indicateur peut modifier l'interprétation des données.
 
 Les émissions totales mettent en avant les pays qui rejettent les plus grandes quantités de CO₂. Les émissions par habitant permettent plutôt de comparer les émissions moyennes rapportées à la population.
@@ -34,7 +34,7 @@ L'application permet de modifier l'échelle du graphique des émissions totales.
 
 Le choix de l'échelle influence donc la perception des différences entre les pays.
 
-## 3.Application de 5 règles GoldenViz
+## 3. Application de 5 règles GoldenViz
 Règle 7 – Étiquettes et graduations lisibles
 
 Les noms des pays sont affichés horizontalement et les axes comportent des unités explicites pour faciliter la lecture.
